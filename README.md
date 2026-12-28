@@ -43,9 +43,11 @@ dsa-c/
 
 ## Running a program
 
+The programs are inside the unit folders, so include the folder name. For example, from the main folder:
+
 ```bash
-gcc filename.c -o output -lm
-./output
+gcc Unit4_Sorting_BST/avl_tree.c -o avl_tree -lm
+./avl_tree
 ```
 
 `-lm` links the math library. Only `postfix_evaluation.c` needs it.
